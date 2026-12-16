@@ -6,6 +6,7 @@
 <title>RS Cuts – Friseur bei B9 in Biel</title>
 <meta name="claude:search" content="Website für RS Cuts, einen Friseur bei B9 in Biel. Preisliste, Infos über Leo, Bildergalerie und Online-Terminbuchung mit freien Zeiten. Dunkles Design mit neon-hellblauen Akzenten, zweisprachig Deutsch und Französisch.">
 <meta name="description" content="RS Cuts, Friseur bei B9 in Biel. Preise ansehen und online buchen. / Coiffeur chez B9 à Bienne.">
+<link rel="icon" type="image/jpeg" href="logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
@@ -23,7 +24,8 @@ section{padding:5rem 1.25rem;max-width:960px;margin:0 auto}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(6,10,16,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:rgba(6,10,16,.88);z-index:21}
 .bar{max-width:960px;margin:0 auto;height:64px;padding:0 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.logo{font:800 1.3rem Syne,sans-serif;color:var(--text);text-decoration:none}
+.logo{font:800 1.3rem Syne,sans-serif;color:var(--text);text-decoration:none;display:flex;align-items:center}
+.logo img{display:block;height:44px;width:auto;mix-blend-mode:lighten}
 nav{display:flex;gap:1.4rem;align-items:center}
 nav a{color:var(--mute);text-decoration:none;font-weight:500}
 nav a:hover{color:var(--neon)}
@@ -68,7 +70,7 @@ footer{border-top:1px solid var(--line);color:var(--mute);text-align:center;padd
 </head>
 <body>
 <header><div class="bar">
-<a class="logo" href="#top">RS Cuts</a>
+<a class="logo" href="#top" aria-label="RS Cuts"><img src="logo.jpg" alt="RS Cuts" width="82" height="44"></a>
 <nav>
 <a href="#buchen"><span class="de">Termin</span><span class="fr">Rendez-vous</span></a>
 <a class="hide" href="#kontakt">Kontakt</a>
